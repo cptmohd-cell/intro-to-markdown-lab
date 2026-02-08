@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= plant.name %></title>
+</head>
+<body>
+    <h1><%= plant.name %></h1>
+    <p><strong>Description:</strong> <%= plant.description %></p>
+    <p><strong>Indoor:</strong> <%= plant.isIndoor ? 'Yes' : 'No' %></p>
+    
+    <a href="/plants/<%= plant._id %>/edit">Edit Plant</a>
+    
+    <form action="/plants/<%= plant._id %>?_method=DELETE" method="POST">
+        <button type="submit">Delete Plant</button>
+    </form>
+    
+    <a href="/plants">Back to All Plants</a>
+</body>
+</html>
